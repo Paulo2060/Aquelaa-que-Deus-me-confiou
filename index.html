@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para a princesa do Altíssimo ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Georgia', serif;
+background: linear-gradient(to right, #0a192f, #112240);
+color: #e6f1ff;
+padding: 30px 15px;
+}
+
+.container {
+max-width: 900px;
+margin: auto;
+padding: 30px;
+background: #020c1b;
+border-radius: 16px;
+box-shadow: 0 0 40px rgba(0,0,0,0.8);
+border: 1px solid rgba(100,255,218,0.2);
+}
+
+header {
+text-align: center;
+margin-bottom: 50px;
+}
+
+header h1 {
+font-family: 'Great Vibes', cursive;
+font-size: 3em;
+color: #64ffda;
+}
+
+header p {
+color: #8892b0;
+margin-top: 10px;
+}
+
+.qualidade {
+margin-bottom: 20px;
+padding: 15px;
+border-left: 3px solid #64ffda;
+background: rgba(17,34,64,0.6);
+border-radius: 8px;
+animation: fadeInUp 0.6s ease both;
+}
+
+.qualidade h2 {
+color: #64ffda;
+font-size: 1.2em;
+}
+
+.qualidade p {
+color: #ccd6f6;
+}
+
+.botao {
+display: block;
+margin: 40px auto;
+background: linear-gradient(135deg,#0a192f,#64ffda);
+color:#0a192f;
+padding:15px 30px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.carta {
+opacity:0;
+transition:1s;
+text-align:center;
+margin-top:20px;
+font-size:1.1em;
+line-height:1.6em;
+}
+
+.carta.aparecer {
+opacity:1;
+}
+
+@keyframes fadeInUp {
+from {opacity:0; transform:translateY(20px);}
+to {opacity:1; transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h1>Para a princesa do Altíssimo, Para my queen TATY </h1>
+<p>100 motivos que me fazem escolher você todos os dias</p>
+</header>
+
+<div id="lista"></div>
+
+<button class="botao" onclick="mostrarCarta()">Clique para ler minha carta</button>
+
+<div class="carta" id="carta">
+<p>
+Minha princesa…
+Existe algo em você que não é comum, é propósito.
+A Bíblia diz em Provérbios 31 que a mulher virtuosa vale mais do que rubis… e eu entendo isso quando olho para você.
+
+Não é só sobre beleza, é sobre essência.
+Não é só sobre sentir, é sobre construir.
+
+Você carrega dentro de si algo raro: paz, firmeza e verdade.
+E isso, hoje, é mais valioso do que qualquer coisa superficial que o mundo oferece.
+
+Em um tempo onde tudo é rápido e descartável, você é escolha consciente.
+Você é daquelas que não passam… permanecem.
+E eu reconheço isso.
+
+Porque quando Deus faz algo com propósito…
+Ele não faz comum.
+
+Ele faz único.
+Como você. Minha estrela.
+
+❤️
+</p>
+</div>
+
+</div>
+
+<script>
+
+const motivosTexto = `
+1.Porque você fez sentido desde o início.
+2.Porque sua essência é rara.
+3.Porque você me traz paz.
+4.Porque você me inspira a ser melhor.
+5.Porque com você tudo fica mais leve.
+6.Porque você é verdadeira no que sente.
+7.Porque sua presença é constante, mesmo longe.
+8.Porque você não força nada, você é.
+9.Porque você tem um jeito único.
+10.Porque com você eu posso ser eu.
+11.Porque seu amor é limpo, sem jogos.
+12.Porque você tem coragem de sentir.
+13.Porque você é real, não perfeita.
+14.Porque você cresce sem perder quem é.
+15.Porque você me entende além das palavras.
+16.Porque você valoriza o que é verdadeiro.
+17.Porque você tem luz própria.
+18.Porque você acalma o caos.
+19.Porque você não complica o simples.
+20.Porque você tem profundidade.
+21.Porque você sabe cuidar.
+22.Porque você respeita o tempo das coisas.
+23.Porque você inspira sem pressionar.
+24.Porque você transmite segurança.
+25.Porque você sente de verdade.
+26.Porque você é constante.
+27.Porque sua beleza vem de dentro.
+28.Porque você tem equilíbrio.
+29.Porque você me traz clareza.
+30.Porque você tem intenção verdadeira.
+31.Porque você soma na minha vida.
+32.Porque você tem propósito.
+33.Porque você me faz querer construir.
+34.Porque eu te escolho sem te prender.
+35.Porque com você existe liberdade.
+36.Porque você me melhora sem me mudar.
+37.Porque você tem maturidade emocional.
+38.Porque você não cria caos onde há paz.
+39.Porque você valoriza consistência.
+40.Porque você transmite estabilidade.
+41.Porque você não brinca com sentimentos.
+42.Porque você vive com verdade.
+43.Porque você constrói ao invés de cobrar.
+44.Porque você respeita processos.
+45.Porque você não sufoca.
+46.Porque você está presente de forma equilibrada.
+47.Porque você é firme em suas decisões.
+48.Porque você sabe ouvir.
+49.Porque você resolve, não só sente.
+50.Porque você traz paz emocional.
+51.Porque você é leve de verdade.
+52.Porque você me dá espaço sem se afastar.
+53.Porque você equilibra razão e emoção.
+54.Porque você se conhece.
+55.Porque você sabe quem é.
+56.Porque você é segura no que sente.
+57.Porque você não joga.
+58.Porque você constrói.
+59.Porque você respeita.
+60.Porque você cuida.
+61.Porque mesmo longe, você é presente.
+62.Porque nossa conexão vai além do físico.
+63.Porque você permanece.
+64.Porque você está nos meus pensamentos com leveza.
+65.Porque você é presença emocional.
+66.Porque você faz falta sem virar ausência.
+67.Porque você é lembrança boa.
+68.Porque você permanece sem esforço.
+69.Porque você é constante em mim.
+70.Porque você é conexão, não circunstância.
+71.Porque você traz equilíbrio.
+72.Porque você simplifica tudo.
+73.Porque você traz clareza.
+74.Porque você respeita sem pressionar.
+75.Porque você conquista sem forçar.
+76.Porque você demonstra sem precisar provar.
+77.Porque você transforma o simples em especial.
+78.Porque você é firme e leve ao mesmo tempo.
+79.Porque você é confiável.
+80.Porque você é estável.
+81.Porque eu admiro quem você é.
+82.Porque você tem valores.
+83.Porque você tem princípios.
+84.Porque você se respeita.
+85.Porque você se posiciona.
+86.Porque você não aceita menos do que merece.
+87.Porque você evolui.
+88.Porque você é autêntica.
+89.Porque você é íntegra.
+90.Porque você é inteira.
+91.Porque você transborda, não depende.
+92.Porque você soma, não pesa.
+93.Porque você inspira.
+94.Porque você é original.
+95.Porque você é rara.
+96.Porque você é diferente.
+97.Porque você é suficiente.
+98.Porque você é calma e firme.
+99.Porque você faz sentido na minha vida.
+100.Porque você é minha amada Taty.
+101.Porque você é a princesa aos olhos do Pai.
+102. Porque você nasceu para ser tratada exatamenre do jeito que te trato.
+103.Porque você é um diamante.
+104.Porque você vale mais que as pedras de rubis.
+105.Porque você é única.
+106.Porque você é maravilhosa.
+107. Porque você foi criada com valor antes mesmo de qualquer conquista, pois a bíblia ensina que cada pessoa é obra das mãos de Deus e possui dignidade que não depende da opinião dos outros.
+108. Porque você valoriza a verdade, e relacionamentos só permanecem quando são sustentados pela sinceridade e pela confiança.
+109. Porque você entende que o amor verdadeiro se demostra nas atitudes, assim como em 1 Coríntios 13 o amor é descrito por acões e nao apenas palavras.
+110. Porque você me lembra que aquilo que vale a pena construir precisa de verdade, respeito, paciência e amor... exatamente os fundamentos que a Bíblia apresenta para relacionamentos duradouros.
+
+`;
+
+
+const listaMotivos = motivosTexto.trim().split("\n");
+const lista = document.getElementById("lista");
+
+let indexMotivo = 0;
+
+function digitarMotivo() {
+
+if (indexMotivo >= listaMotivos.length) return;
+
+const linha = listaMotivos[indexMotivo];
+
+if (linha.trim() !== "") {
+
+const numero = linha.split(".")[0];
+const texto = linha.substring(linha.indexOf(".") + 1);
+
+const div = document.createElement("div");
+div.className = "qualidade";
+
+const titulo = document.createElement("h2");
+titulo.innerText = `Motivo ${numero}`;
+
+const paragrafo = document.createElement("p");
+
+div.appendChild(titulo);
+div.appendChild(paragrafo);
+lista.appendChild(div);
+
+digitarTexto(paragrafo, texto.trim(), 0, () => {
+indexMotivo++;
+setTimeout(digitarMotivo, 10);
+});
+
+} else {
+indexMotivo++;
+digitarMotivo();
+}
+
+}
+
+function digitarTexto(elemento, texto, i, callback) {
+
+if (i < texto.length) {
+elemento.innerHTML += texto.charAt(i);
+setTimeout(() => digitarTexto(elemento, texto, i + 1, callback), 2);
+} else {
+callback();
+}
+
+}
+
+// inicia automático
+digitarMotivo();
+
+function mostrarCarta(){
+document.getElementById("carta").classList.add("aparecer");
+}
+
+</script>
+
+</body>
+</html>
